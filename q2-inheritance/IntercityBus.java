@@ -12,7 +12,7 @@ public class IntercityBus extends Vehicle {
         return company;
     }
 
-    // Inherits Vehicle.calculateFare(km) without overriding it
+    
 
     @Override
     public String getDetails() {
