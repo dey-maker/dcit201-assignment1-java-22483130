@@ -1,4 +1,4 @@
-// David Ackom Hayford | 22483130 | https://github.com
+// David Ackom Hayford | 22483130 | https://github.com/dey-maker/dcit201-assignment-java-22483130
 === Q1: MoMoWallet Test ===
 Valid deposit (6000): true
 Invalid deposit (-50): false
