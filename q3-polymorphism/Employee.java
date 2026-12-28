@@ -27,7 +27,7 @@ public class Employee {
         return "Salaried";
     }
 
-    // Calls getRole() and calculatePay() dynamically so subclasses print their own values
+    
     @Override
     public String toString() {
         return String.format("%s | %s (%s) | Pay: GHS %.2f", staffId, name, getRole(), calculatePay());

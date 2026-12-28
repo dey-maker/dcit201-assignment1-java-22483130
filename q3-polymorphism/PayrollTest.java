@@ -17,12 +17,12 @@ public class PayrollTest {
 
         System.out.printf("%nTotal Payroll: GHS %.2f%n%n", Payroll.totalPayroll(staff));
 
-        // Both overloaded versions of calculateBonus for one employee
+        
         Employee sample = staff[0];
         System.out.printf("Default 10%% Bonus for %s: GHS %.2f%n", sample.getName(), Payroll.calculateBonus(sample));
         System.out.printf("Custom 15%% Bonus for %s: GHS %.2f%n%n", sample.getName(), Payroll.calculateBonus(sample, 15.0));
 
-        // describe() for every employee
+       
         System.out.println("Staff Descriptions:");
         for (Employee e : staff) {
             System.out.println("- " + Payroll.describe(e));
