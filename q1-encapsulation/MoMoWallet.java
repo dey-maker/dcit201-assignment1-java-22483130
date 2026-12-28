@@ -27,7 +27,7 @@ public class MoMoWallet {
         this.transactionCount = 0;
     }
 
-    // 3. Deposit: rejects 0 or negative numbers
+   
     public boolean deposit(double amount) {
         if (amount <= 0) {
             return false;
@@ -37,7 +37,7 @@ public class MoMoWallet {
         return true;
     }
 
-    // 4. Withdraw: checks PIN, positive amount, sufficient balance, and daily limit
+    
     public boolean withdraw(double amount, String pin) {
         if (!this.pin.equals(pin)) {
             return false;
@@ -55,7 +55,7 @@ public class MoMoWallet {
         return true;
     }
 
-    // 5. Transfer: reuses withdraw() on sender and deposit() on receiver
+   
     public boolean transfer(MoMoWallet to, double amount, String pin) {
         if (to == null || to == this) {
             return false; // Reject null receiver or sending money to yourself
@@ -67,7 +67,7 @@ public class MoMoWallet {
         return false;
     }
 
-    // 6. Change PIN: requires old PIN match + valid 4-digit new PIN
+    
     public boolean changePin(String oldPin, String newPin) {
         if (!this.pin.equals(oldPin)) {
             return false;
@@ -79,7 +79,7 @@ public class MoMoWallet {
         return true;
     }
 
-    // 8. Getters only (strictly NO setBalance() and NO getPin())
+   
     public String getOwnerName() {
         return ownerName;
     }
@@ -101,7 +101,7 @@ public class MoMoWallet {
         return phoneNumber.substring(0, 3) + "****" + phoneNumber.substring(7);
     }
 
-    // 9. Formatted summary string
+   
     @Override
     public String toString() {
         return String.format("%s (%s): GHS %.2f", ownerName, getMaskedPhone(), balance);
