@@ -17,12 +17,12 @@ public abstract class Notification {
         return message;
     }
 
-    // Abstract methods: subclasses MUST implement these
+   
     public abstract String getChannel();
     public abstract boolean isValidRecipient();
     public abstract double getCost();
 
-    // Template method: shared sending logic for all notifications
+   
     public final String send() {
         if (!isValidRecipient()) {
             return "[" + getChannel() + "] FAILED: Invalid recipient (" + recipient + ")";

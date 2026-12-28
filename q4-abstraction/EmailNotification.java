@@ -19,7 +19,7 @@ public class EmailNotification extends Notification implements Schedulable {
         }
         int atIndex = r.indexOf('@');
         int dotIndex = r.lastIndexOf('.');
-        // Must have '@' (not at start) and a '.' after '@' (not at the very end)
+       
         return atIndex > 0 && dotIndex > atIndex + 1 && dotIndex < r.length() - 1;
     }
 
